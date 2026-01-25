@@ -1,1 +1,2 @@
 
+    countdown_turtle.hideturtle()
