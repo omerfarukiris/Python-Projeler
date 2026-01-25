@@ -54,6 +54,9 @@ def show_turtle_random():
         hide_turtle()
         random.choice(turtle_list).showturtle()
         screen.ontimer(show_turtle_random,500)
+    if game_over: 
+        hide_turtle()
+
 
 def countdown(time):
     global game_over
